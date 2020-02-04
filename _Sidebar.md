@@ -4,8 +4,10 @@
 
 [Why use a DAO?](https://github.com/metacartel/MCV/wiki/Why-use-a-DAO-structure%3F)
 
-[The Grimoire / Operating Agreement](https://github.com/metacartel/MCV/wiki/The-Grimoire)
+[The Grimoire operating agreement](https://github.com/metacartel/MCV/wiki/The-Grimoire---Operating-Agreement)
 
-[DAO Membership](https://github.com/metacartel/MCV/wiki/DAO-Membership)
+[DAO membership and admission](https://github.com/metacartel/MCV/wiki/DAO-Membership-and-admission)
 
-[DAO Governance Rights]
+[DAO rights and obligations](https://github.com/metacartel/MCV/wiki/DAO-Membership-Rights-&-Obligations)
+
+[Addressing US securities regulations](https://github.com/metacartel/MCV/wiki/Addressing-securities-regulations)
