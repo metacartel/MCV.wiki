@@ -1,8 +1,8 @@
 ### Links
 
-- [Link to the whitepaper (first release)](https://github.com/metacartel/MCV/blob/master/Whitepaper.pdf)
-- [Link to the legal docs](https://github.com/metacartel/MCV/tree/master/Legal/Grimoire%20and%20Exhibits)
-- [Link to the Moloch v2 smart contract code](https://github.com/MolochVentures/moloch)
+- [Whitepaper (first release)](https://github.com/metacartel/MCV/blob/master/Whitepaper.pdf)
+- [Legal docs](https://github.com/metacartel/MCV/tree/master/Legal/Grimoire%20and%20Exhibits)
+- [Moloch v2 smart contract code](https://github.com/MolochVentures/moloch)
 - [Venture DAO Smart Contract deployment config-details](https://github.com/metacartel/MCV/wiki/v2-Smart-contract-deployment-configs)
 ---
 
