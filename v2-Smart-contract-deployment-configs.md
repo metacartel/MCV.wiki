@@ -1,5 +1,3 @@
-# Venture DAO Smart Contracts
-
 Live Ethereum Address:
 **[0x4570b4faf71e23942b8b9f934b47ccedf7540162](https://etherscan.io/address/0x4570b4faf71e23942b8b9f934b47ccedf7540162)**
 
