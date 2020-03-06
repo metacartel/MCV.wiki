@@ -8,6 +8,8 @@ Live Ethereum Address:
 - [Contract ABI](https://gist.githubusercontent.com/ameensol/fe1946d14b71162a699ad153b5cebac8/raw/92cf5414e8d1532c37bb7a29b96f4e8a95eb1f4c/molochv2_abi.json)
 - [Deployment transaction hash](https://etherscan.io/tx/0x0fa471df9c11cf9683dcf44a39b7066da190a1c70d89f51369aaaec7ff98efb8)
 - [Gas Usage](https://docs.google.com/spreadsheets/d/1LFtETGOsghYVJeTIF4v1L9cBB3IKu1LS9ypb7b-GtVY/edit#gid=0)
+- [Consensys Diligence Audit of Moloch v2 smart contracts](https://diligence.consensys.net/audits/2020/01/the-lao/#appendix-disclosure)
+- https://twitter.com/ameensol/status/1228763097084485632
 
 ---
 
