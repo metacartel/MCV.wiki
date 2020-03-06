@@ -2,10 +2,8 @@
 
 - [Link to the whitepaper (first release)](https://github.com/metacartel/MCV/blob/master/Whitepaper.pdf)
 - [Link to the legal docs](https://github.com/metacartel/MCV/tree/master/Legal/Grimoire%20and%20Exhibits)
-- [Link to the code](https://github.com/MolochVentures/moloch)
-- [Consensys Diligence Audit of Moloch v2 smart contracts](https://diligence.consensys.net/audits/2020/01/the-lao/#appendix-disclosure)
-- https://twitter.com/ameensol/status/1228763097084485632
-
+- [Link to the Moloch v2 smart contract code](https://github.com/MolochVentures/moloch)
+- [Venture DAO Smart Contract deployment config-details](https://github.com/metacartel/MCV/wiki/v2-Smart-contract-deployment-configs)
 ---
 
 ### Summary of Venture DAO
