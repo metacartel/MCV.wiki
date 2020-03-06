@@ -17,7 +17,7 @@ The members of the DAO are the designated investors of the DAO: they will be the
 **MCV is made up of a code and law pairing, where the DAO’s business entity is tightly coupled with its smart contracts and token technology deployed on the Ethereum mainnet.** The technology half of MCV will consist of an instance of the [Moloch v2 smart contract standard](https://github.com/MolochVentures/moloch) and the legal half consisting a member-managed Delaware limited liability company governed primarily by the Grimoire (the “Limited Liability Company Agreement”) and the statutes of the Delaware Limited Liability Company Act. The general philosophy behind this pairing of blockchain technology with law to augment organisations can be found in further detail in the [Zerolaw Augmentation Paper](https://github.com/zerolawtech/ZAP-Tech/blob/master/docs/papers-and-research/ZAP-Whitepaper.md).
 
 
-[Context](https://github.com/metacartel/MCV/wiki/Context-for-the-DAO)
+[Context of MetaCartel Ventures](https://github.com/metacartel/MCV/wiki/Context-for-the-DAO)
 
 [Why use a DAO?](https://github.com/metacartel/MCV/wiki/Why-use-a-DAO-structure%3F)
 
