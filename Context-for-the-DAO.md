@@ -23,6 +23,8 @@ In July 2019, the MetaCartel launched the Ethereum community’s first ever DApp
 - Provided grant funding and support to over 13 projects, that range from: NFT conference ticketing (Mintbase), DAO Infrastructure (PocketMoloch, DAOHaus), DAO reputation systems (Pepper4D), DeFi based business models (rDAI), Smart contract automation (Gelato Finance), and Events sponsorship coordination DAOs (Orochi DAO)
 - The operators of MetaCartel provides assistance and support alongside grants to projects in sourcing initial pilots opportunities as well as  initial customers and partners.
 
+(written december 2019)
+
 With its current efforts to support such projects, MetaCartel Ventures is in a unique vantage point to identify as well as attract high potential investment opportunities at the earliest stages.
 
 “Start by doing what's necessary; then do what's possible; and suddenly you are doing the impossible” 
